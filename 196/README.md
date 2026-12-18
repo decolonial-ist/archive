@@ -16,8 +16,9 @@
 
 ## Где упоминается в базе знаний
 
-Сноски на этот материал стоят в 39 местах.
+Сноски на этот материал стоят в 40 местах.
 
+- [Украинцы](https://decolonial.ist/peoples/ukrainians/)
 - [Московско-украинская война (1658–1659)](https://decolonial.ist/campaigns/C0003/)
 - [Издание «Синопсиса» (1674)](https://decolonial.ist/campaigns/C0006/)
 - [Решетиловские статьи (1709)](https://decolonial.ist/campaigns/C0016/)

@@ -349,6 +349,21 @@
    "telegram": {}
   },
   {
+   "id": 49,
+   "title": "Чеченцы и ингуши в Османской империи во второй половине XIX в.: процессы эмиграции и реэмиграции",
+   "year": "2024",
+   "author": "Чапанов А. К.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2024 года под авторским правом",
+   "why_not": "права: современная публикация 2024 года под авторским правом",
+   "card": "https://archive.decolonial.ist/49",
+   "source": "https://web.archive.org/web/20260928041824/https://kbsu.ru/wp-content/uploads/2024/03/02_chapanov.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
    "id": 58,
    "title": "African Borders: Neither Random Nor Decided at the Berlin Conference",
    "year": "2025",
@@ -4306,6 +4321,21 @@
    "telegram": {}
   },
   {
+   "id": 286,
+   "title": "Пытки в Чечне: «стабилизация» кошмара",
+   "year": "2007",
+   "author": "Международная федерация за права человека, Правозащитный центр «Мемориал»",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (fidh.org)",
+   "why_not": "права: материал организации или СМИ под авторским правом (fidh.org)",
+   "card": "https://archive.decolonial.ist/286",
+   "source": "http://www.fidh.org/IMG/pdf/Tchetche462-4derniereversionsept2007.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
    "id": 310,
    "title": "Памятники и памятные знаки жертвам политических репрессий - мемориал в Грозном",
    "year": "2014",
@@ -4788,6 +4818,36 @@
    "card": "https://archive.decolonial.ist/334",
    "source": "https://archive.org/details/e0h0u",
    "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 358,
+   "title": "2025 deadliest year for civilians in Ukraine since 2022, UN human rights monitors find",
+   "year": "2026",
+   "author": "Управление Верховного комиссара ООН по правам человека",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/358",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/358",
+   "source": "https://ukraine.ohchr.org/en/2025-deadliest-year-for-civilians-in-Ukraine-since-2022-UN-human-rights-monitors-find",
+   "files": [
+    {
+     "name": "2025_deadliest_year_for_civilians_in_ukraine_since_rights_monitors_find_2026.txt",
+     "bytes": 5740,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/358/2025_deadliest_year_for_civilians_in_ukraine_since_rights_monitors_find_2026.txt",
+     "where": "repo"
+    },
+    {
+     "name": "2025_deadliest_year_for_civilians_in_ukraine_since_rights_monitors_find_2026.pdf",
+     "bytes": 30410,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/358/2025_deadliest_year_for_civilians_in_ukraine_since_rights_monitors_find_2026.pdf",
+     "where": "repo"
+    }
+   ],
    "telegram": {}
   },
   {
@@ -9061,6 +9121,21 @@
    "telegram": {}
   },
   {
+   "id": 605,
+   "title": "История сталинского Гулага. Конец 1920-х — первая половина 1950-х годов. Том 5. Спецпереселенцы в СССР",
+   "year": "2004",
+   "author": "Царевская-Дякина Т. В.",
+   "people": "Несколько",
+   "published": false,
+   "rights": "проверить",
+   "basis": "перепубликация (imwerden.de), издание 2004 года",
+   "why_not": "права: перепубликация (imwerden.de), издание 2004 года",
+   "card": "https://archive.decolonial.ist/605",
+   "source": "https://imwerden.de/pdf/istoriya_stalinskikh_repressy_v_sssr_tom5_2004__ocr.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
    "id": 606,
    "title": "Постановление Совета Министров СССР № 1439-649с «О снятии некоторых ограничений в правовом положении спецпоселенцев»",
    "year": "1954",
@@ -9088,6 +9163,21 @@
      "where": "repo"
     }
    ],
+   "telegram": {}
+  },
+  {
+   "id": 609,
+   "title": "Russia boosts grain exports with crops from parts of Ukraine it controls",
+   "year": "2025",
+   "author": "Polityuk P.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2025 года под авторским правом",
+   "why_not": "права: современная публикация 2025 года под авторским правом",
+   "card": "https://archive.decolonial.ist/609",
+   "source": "https://www.reuters.com/markets/commodities/russia-boosts-grain-exports-with-crops-parts-ukraine-it-controls-2025-08-06/",
+   "files": [],
    "telegram": {}
   },
   {
@@ -10231,6 +10321,29 @@
    "telegram": {}
   },
   {
+   "id": 667,
+   "title": "Договор о мире и принципах взаимоотношений между Российской Федерацией и Чеченской Республикой Ичкерия от 12 мая 1997 года",
+   "year": "1997",
+   "author": "Российская Федерация; Чеченская Республика Ичкерия",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/667",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/667",
+   "source": "https://ru.wikisource.org/wiki/Договор_о_мире_и_принципах_взаимоотношений_между_РФ_и_ЧРИ_(1997)",
+   "files": [
+    {
+     "name": "dogovor_o_mire_i_principah_vzaimootnosheniy_mezhdu_ot_12_maya_1997_goda_1997.txt",
+     "bytes": 1718,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/667/dogovor_o_mire_i_principah_vzaimootnosheniy_mezhdu_ot_12_maya_1997_goda_1997.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
    "id": 671,
    "title": "Указ Президента Российской Федерации от 25 июня 1996 г. № 985 о выводе сил и средств, входящих в состав Временных объединенных сил, с территории Чеченской Республики",
    "year": "1996",
@@ -10496,6 +10609,21 @@
    "telegram": {}
   },
   {
+   "id": 711,
+   "title": "Тернистый путь к свободе. Правительственные документы Чеченской Республики, статьи, интервью",
+   "year": "1993",
+   "author": "Правительство Чеченской Республики",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 1993 года под авторским правом",
+   "why_not": "права: современная публикация 1993 года под авторским правом",
+   "card": "https://archive.decolonial.ist/711",
+   "source": "http://web.archive.org/web/20231202020429/https://constitutions.ru/?p=18026",
+   "files": [],
+   "telegram": {}
+  },
+  {
    "id": 712,
    "title": "Миллион первый",
    "year": "2002",
@@ -10743,6 +10871,81 @@
    "telegram": {}
   },
   {
+   "id": 827,
+   "title": "Материалы для новой истории Кавказа с 1722 по 1803 год. Часть вторая (с пятью планами)",
+   "year": "1869",
+   "author": "Бутков П. Г.",
+   "people": "Несколько",
+   "published": true,
+   "rights": "свободно",
+   "basis": "общественное достояние: издано в 1869 году",
+   "card": "https://archive.decolonial.ist/827",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/827",
+   "source": "https://archive.org/download/materialy_dlya_novoy_istorii_kavkaza_s_1722_po_1803_god_parts_1_3/materialy_dlya_novoy_istorii_kavkaza_s_1722_po_1803_god_part_2.pdf",
+   "files": [
+    {
+     "name": "materialy_dlya_novoy_istorii_kavkaza_s_1722_po_180_aya_s_pyatyu_planami_1869_butkov_chast2_spb1869_glify_te.txt",
+     "bytes": 2137397,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/827/materialy_dlya_novoy_istorii_kavkaza_s_1722_po_180_aya_s_pyatyu_planami_1869_butkov_chast2_spb1869_glify_te.txt",
+     "where": "repo"
+    },
+    {
+     "name": "materialy_dlya_novoy_istorii_kavkaza_s_1722_po_180_aya_s_pyatyu_planami_1869.pdf",
+     "bytes": 43618150,
+     "sha256": "6656b7fc3563cb9eec61e28a93f38e77897b74f7b4b0b7e5cfb80c73bf6a0294",
+     "url": "https://github.com/decolonial-ist/archive/releases/download/originals-v2/827__materialy_dlya_novoy_istorii_kavkaza_s_1722_po_180_aya_s_pyatyu_planami_1869.pdf",
+     "where": "release"
+    },
+    {
+     "name": "materialy_dlya_novoy_istorii_kavkaza_s_1722_po_180_aya_s_pyatyu_planami_1869_butkov_chast2_spb1869_sloi_tex.txt",
+     "bytes": 2312855,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/827/materialy_dlya_novoy_istorii_kavkaza_s_1722_po_180_aya_s_pyatyu_planami_1869_butkov_chast2_spb1869_sloi_tex.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 895,
+   "title": "Указ Президента Российской Федерации от 15 февраля 2007 г. № 172 «О досрочном прекращении полномочий Президента Чеченской Республики»",
+   "year": "2007",
+   "author": "Путин В. В.",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/895",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/895",
+   "source": "https://web.archive.org/web/20260121034011/http://kremlin.ru/acts/bank/25016",
+   "files": [
+    {
+     "name": "ukaz_prezidenta_rossiyskoy_federacii_ot_15_fevraly_echenskoy_respubliki_2007.txt",
+     "bytes": 6427,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/895/ukaz_prezidenta_rossiyskoy_federacii_ot_15_fevraly_echenskoy_respubliki_2007.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 901,
+   "title": "Власти отменили режим контртеррористической операции в Чечне",
+   "year": "2009",
+   "author": "NEWSru.com",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (newsru.com)",
+   "why_not": "права: материал организации или СМИ под авторским правом (newsru.com)",
+   "card": "https://archive.decolonial.ist/901",
+   "source": "https://www.newsru.com/russia/16apr2009/over.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
    "id": 919,
    "title": "Death in Chechnya",
    "year": "1995",
@@ -10784,6 +10987,21 @@
    "why_not": "права: материал организации или СМИ под авторским правом (memo.ru)",
    "card": "https://archive.decolonial.ist/922",
    "source": "https://web.archive.org/web/20240513064941/http://old.memo.ru/hr/hotpoints/chechen/filter/filtrru_toc.htm",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 941,
+   "title": "In a Climate of Fear: \"Political Process\" and Parliamentary Elections in Chechnya",
+   "year": "2005",
+   "author": "Joint Publication of the International Helsinki Federation for Human Rights, International Federation for Human Rights, Norwegian Helsinki Committee, Center \"Demos\", Human Rights Center \"Memorial\"",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (fidh.org)",
+   "why_not": "права: материал организации или СМИ под авторским правом (fidh.org)",
+   "card": "https://archive.decolonial.ist/941",
+   "source": "https://www.fidh.org/IMG/pdf/chechnya112005a.pdf",
    "files": [],
    "telegram": {}
   },
@@ -11221,6 +11439,21 @@
      "where": "repo"
     }
    ],
+   "telegram": {}
+  },
+  {
+   "id": 1129,
+   "title": "Моя война. Чеченский дневник окопного генерала",
+   "year": "2001",
+   "author": "Трошев Г. Н.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2001 года под авторским правом",
+   "why_not": "права: современная публикация 2001 года под авторским правом",
+   "card": "https://archive.decolonial.ist/1129",
+   "source": "https://search.worldcat.org/isbn/5264006571",
+   "files": [],
    "telegram": {}
   },
   {
@@ -12138,6 +12371,21 @@
    "why_not": "права: современная публикация 1996 года под авторским правом",
    "card": "https://archive.decolonial.ist/1298",
    "source": "https://web.archive.org/web/20251014051222/https://rutube.ru/video/7e5d459618d563075c3733ac0b55caf4/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 1299,
+   "title": "Чеченская Республика Ичкерия. Общий обзор",
+   "year": "1997",
+   "author": "Музаев Т. М.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 1997 года под авторским правом",
+   "why_not": "права: современная публикация 1997 года под авторским правом",
+   "card": "https://archive.decolonial.ist/1299",
+   "source": "https://web.archive.org/web/20260923052440/http://www.igpi.ru/monitoring/1047645476/oct_97/chechen.html",
    "files": [],
    "telegram": {}
   },
@@ -13834,6 +14082,90 @@
    "telegram": {}
   },
   {
+   "id": 1441,
+   "title": "Chechnia - the OSCE experience 1995-2003",
+   "year": "2008",
+   "author": "Skagestad O. G.",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "CyberLeninka: CC BY (лицензия указана на странице статьи)",
+   "card": "https://archive.decolonial.ist/1441",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/1441",
+   "source": "https://web.archive.org/web/20261012093953/https://cyberleninka.ru/article/n/chechnia-the-osce-experience-1995-2003",
+   "files": [
+    {
+     "name": "chechnia_the_osce_experience_1995_2003_2008.txt",
+     "bytes": 56125,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/1441/chechnia_the_osce_experience_1995_2003_2008.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 1490,
+   "title": "Война за чеченскую нефть. Остросюжетный сериал. Премьера",
+   "year": "2009",
+   "author": "Пыльнова Д., Шкрылев Д.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (novayagazeta.ru)",
+   "why_not": "права: материал организации или СМИ под авторским правом (novayagazeta.ru)",
+   "card": "https://archive.decolonial.ist/1490",
+   "source": "https://web.archive.org/web/20250529085432/https://novayagazeta.ru/articles/2009/01/29/44078-voyna-za-chechenskuyu-neft",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 1543,
+   "title": "Распоряжение Правительства Российской Федерации от 1 октября 1999 г. № 1538-р «Об образовании Российского информационного центра (Росинформцентра)»",
+   "year": "1999",
+   "author": "Правительство Российской Федерации",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/1543",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/1543",
+   "source": "https://web.archive.org/web/20210801230204/https://rulaws.ru/goverment/Rasporyazhenie-Pravitelstva-RF-ot-01.10.1999-N-1538-r/",
+   "files": [
+    {
+     "name": "rasporyazhenie_pravitelstva_rossiyskoy_federacii_o_ntra_rosinformcentra_1999.txt",
+     "bytes": 9319,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/1543/rasporyazhenie_pravitelstva_rossiyskoy_federacii_o_ntra_rosinformcentra_1999.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 1560,
+   "title": "Стенограмма заседания 14 сентября 1999 г.",
+   "year": "1999",
+   "author": "Государственная Дума Федерального Собрания РФ",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/1560",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/1560",
+   "source": "https://web.archive.org/web/20200204233310/http://transcript.duma.gov.ru/node/2325/",
+   "files": [
+    {
+     "name": "stenogramma_zasedaniya_14_sentyabrya_1999_g_1999.txt",
+     "bytes": 42908,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/1560/stenogramma_zasedaniya_14_sentyabrya_1999_g_1999.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
    "id": 1580,
    "title": "Чечня (Нохчичьо) - взгляд изнутри",
    "year": "1995",
@@ -13845,6 +14177,74 @@
    "why_not": "права: современная публикация 1995 года под авторским правом",
    "card": "https://archive.decolonial.ist/1580",
    "source": "https://ichkeria.net/wp-content/uploads/2020/07/2-d0a1d0bed181d0bbd0b0d0bcd0b1d0b5d0bad0bed0b2-d0ae.-d09dd0bed185d187d0b8d187d0bed18c-d0b2d0b7d0b3d0bbd18fd0b4-d0b8d0b7d0bdd183d182d180d0b8-1996okfinoapag24.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 1589,
+   "title": "«Грязная война»: исчезновения, пытки и внесудебные расправы",
+   "year": "2001",
+   "author": "Human Rights Watch",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "Human Rights Watch: CC BY-NC-ND 3.0, перепубликация без переработки, некоммерчески, со ссылкой",
+   "card": "https://archive.decolonial.ist/1589",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/1589",
+   "source": "https://www.hrw.org/legacy/russian/reports/russia/2001/mar/",
+   "files": [
+    {
+     "name": "gryaznaya_voyna_ischeznoveniya_pytki_i_vnesudebnye_raspravy_2001.txt",
+     "bytes": 321840,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/1589/gryaznaya_voyna_ischeznoveniya_pytki_i_vnesudebnye_raspravy_2001.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 1592,
+   "title": "Доклад Независимой международной комиссии по расследованию событий на Украине",
+   "year": "2025",
+   "author": "Совет ООН по правам человека",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/1592",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/1592",
+   "source": "https://documents.un.org/api/symbol/access?s=A/HRC/58/67&l=ru&t=pdf",
+   "files": [
+    {
+     "name": "doklad_nezavisimoy_mezhdunarodnoy_komissii_po_rass_u_sobytiy_na_ukraine_2025.pdf",
+     "bytes": 1009596,
+     "sha256": "df5fa8f5ee2e2d349ad2135b87e3f4f2cad98c1bd06c2ad9ba397cebf4c846c1",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/1592/doklad_nezavisimoy_mezhdunarodnoy_komissii_po_rass_u_sobytiy_na_ukraine_2025.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "doklad_nezavisimoy_mezhdunarodnoy_komissii_po_rass_u_sobytiy_na_ukraine_2025.txt",
+     "bytes": 156340,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/1592/doklad_nezavisimoy_mezhdunarodnoy_komissii_po_rass_u_sobytiy_na_ukraine_2025.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 1596,
+   "title": "Украина: военные преступления российских агрессоров. Доклад миссии российских правозащитников. Часть I",
+   "year": "2025",
+   "author": "Малыхин В., Морозова Н., Орлов О. П., при участии А. Черкасова",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "доклад «Мемориала» под авторским правом",
+   "why_not": "права: доклад «Мемориала» под авторским правом",
+   "card": "https://archive.decolonial.ist/1596",
+   "source": "https://memorialcenter.org/analytics/ukraina-voennye-prestupleniya-rossijskih-agressorov",
    "files": [],
    "telegram": {}
   },
@@ -13917,6 +14317,139 @@
    "telegram": {}
   },
   {
+   "id": 2017,
+   "title": "Тайна уничтожения Масхадова",
+   "year": "2005",
+   "author": "Политковская А. С.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (novayagazeta.ru)",
+   "why_not": "права: материал организации или СМИ под авторским правом (novayagazeta.ru)",
+   "card": "https://archive.decolonial.ist/2017",
+   "source": "https://web.archive.org/web/20250213060234/https://politkovskaya.novayagazeta.ru/pub/2005/2005-079.shtml",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 2208,
+   "title": "Conference room paper of the Independent International Commission of Inquiry on Ukraine (A/HRC/52/CRP.4)",
+   "year": "2023",
+   "author": "Independent International Commission of Inquiry on Ukraine",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2208",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2208",
+   "source": "https://www.ohchr.org/sites/default/files/2023-08/A_HRC_52_CRP.4_En%20(003).pdf",
+   "files": [
+    {
+     "name": "conference_room_paper_of_the_independent_internati_raine_a_hrc_52_crp_4_2023.pdf",
+     "bytes": 1746180,
+     "sha256": "44143c873fad60aabfcb108483fd6eb7cbc0b97cdacab872c568d5b165dda8c8",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2208/conference_room_paper_of_the_independent_internati_raine_a_hrc_52_crp_4_2023.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "conference_room_paper_of_the_independent_internati_raine_a_hrc_52_crp_4_2023.txt",
+     "bytes": 854698,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2208/conference_room_paper_of_the_independent_internati_raine_a_hrc_52_crp_4_2023.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2211,
+   "title": "Independent International Commission of Inquiry on Ukraine, Note by the Secretary-General (A/79/549)",
+   "year": "2024",
+   "author": "Independent International Commission of Inquiry on Ukraine",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2211",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2211",
+   "source": "https://documents.un.org/api/symbol/access?s=A/79/549&l=ru&t=pdf",
+   "files": [
+    {
+     "name": "independent_international_commission_of_inquiry_on_ary_general_a_79_549_2024_coi_ga79_a79_549_a_79_549_ru.txt",
+     "bytes": 177811,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2211/independent_international_commission_of_inquiry_on_ary_general_a_79_549_2024_coi_ga79_a79_549_a_79_549_ru.txt",
+     "where": "repo"
+    },
+    {
+     "name": "independent_international_commission_of_inquiry_on_ary_general_a_79_549_2024_coi_ga79_a79_549_a_79_549_en.txt",
+     "bytes": 100453,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2211/independent_international_commission_of_inquiry_on_ary_general_a_79_549_2024_coi_ga79_a79_549_a_79_549_en.txt",
+     "where": "repo"
+    },
+    {
+     "name": "independent_international_commission_of_inquiry_on_ary_general_a_79_549_2024_coi_ga79_a79_549_a_79_549_ru.pdf",
+     "bytes": 574774,
+     "sha256": "34513dca62a1366c53188c189146e08365c5a654151e7eb90d0118fda0cadd26",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2211/independent_international_commission_of_inquiry_on_ary_general_a_79_549_2024_coi_ga79_a79_549_a_79_549_ru.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "independent_international_commission_of_inquiry_on_ary_general_a_79_549_2024_coi_ga79_a79_549_a_79_549_en.pdf",
+     "bytes": 372319,
+     "sha256": "2cd5dca9a55c1df0f7bfbbaad6226e645f8ef60761ffed0bbaccd47c5955d32a",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2211/independent_international_commission_of_inquiry_on_ary_general_a_79_549_2024_coi_ga79_a79_549_a_79_549_en.pdf",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2213,
+   "title": "Report of the Independent International Commission of Inquiry on Ukraine (A/HRC/61/61)",
+   "year": "2026",
+   "author": "Independent International Commission of Inquiry on Ukraine",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2213",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2213",
+   "source": "https://documents.un.org/api/symbol/access?s=A/HRC/61/61&l=ru&t=pdf",
+   "files": [
+    {
+     "name": "report_of_the_independent_international_commission_ukraine_a_hrc_61_61_2026_coi_hrc61_a_hrc_61_61_a_hrc_61.txt",
+     "bytes": 85402,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2213/report_of_the_independent_international_commission_ukraine_a_hrc_61_61_2026_coi_hrc61_a_hrc_61_61_a_hrc_61.txt",
+     "where": "repo"
+    },
+    {
+     "name": "report_of_the_independent_international_commission_ukraine_a_hrc_61_61_2026_coi_hrc61_a_hrc_61_61_a_hrc_61_2.txt",
+     "bytes": 154961,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2213/report_of_the_independent_international_commission_ukraine_a_hrc_61_61_2026_coi_hrc61_a_hrc_61_61_a_hrc_61_2.txt",
+     "where": "repo"
+    },
+    {
+     "name": "report_of_the_independent_international_commission_ukraine_a_hrc_61_61_2026_coi_hrc61_a_hrc_61_61_a_hrc_61.pdf",
+     "bytes": 330965,
+     "sha256": "e6a9e5ed28d8dff68b6a5d22107ad097444da16e884dd60ecbbc951ef7ce0ca7",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2213/report_of_the_independent_international_commission_ukraine_a_hrc_61_61_2026_coi_hrc61_a_hrc_61_61_a_hrc_61.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "report_of_the_independent_international_commission_ukraine_a_hrc_61_61_2026_coi_hrc61_a_hrc_61_61_a_hrc_61_2.pdf",
+     "bytes": 389148,
+     "sha256": "be09b3ba1d10a12cbcafb0f5f6480fe2c2141aeaf78d5aa9c8da986f96f2de6d",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2213/report_of_the_independent_international_commission_ukraine_a_hrc_61_61_2026_coi_hrc61_a_hrc_61_61_a_hrc_61_2.pdf",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
    "id": 2229,
    "title": "Arbitrary detention, torture and ill-treatment in the context of armed conflict in eastern Ukraine, 2014-2021",
    "year": "2021",
@@ -13955,6 +14488,182 @@
      "bytes": 2797442,
      "sha256": "d91ac303e6b255eb5480e7a9d0599f55cfc59ab093914e374700feddea71214a",
      "url": "https://github.com/decolonial-ist/archive/blob/main/2229/arbitrary_detention_torture_and_ill_treatment_in_t_rn_ukraine_2014_2021_2021_ohchr_arbitrary_detention_tort_2.pdf",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2230,
+   "title": "Attacks against Ukraine’s energy infrastructure and update on the human rights situation in Ukraine, 1 December 2025 – 31 May 2026",
+   "year": "2026",
+   "author": "Office of the United Nations High Commissioner for Human Rights (HRMMU)",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2230",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2230",
+   "source": "https://ukraine.ohchr.org/sites/default/files/2026-06/2026-06-29%20PR44.pdf",
+   "files": [
+    {
+     "name": "attacks_against_ukraine_s_energy_infrastructure_an_ber_2025_31_may_2026_2026_ohchr_attacks_against_ukraine.pdf",
+     "bytes": 2710578,
+     "sha256": "14f1d1831b3617acfa3fcf91b8db8f48dec87609cf4e4bad0be18e8149bd15c1",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2230/attacks_against_ukraine_s_energy_infrastructure_an_ber_2025_31_may_2026_2026_ohchr_attacks_against_ukraine.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "attacks_against_ukraine_s_energy_infrastructure_an_ber_2025_31_may_2026_2026_ohchr_attacks_against_ukraine_2.pdf",
+     "bytes": 2852853,
+     "sha256": "29e56db5cdef9e0d7cc863f50304e33558252b8dc49ab1cadd5bd39c6203b3db",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2230/attacks_against_ukraine_s_energy_infrastructure_an_ber_2025_31_may_2026_2026_ohchr_attacks_against_ukraine_2.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "attacks_against_ukraine_s_energy_infrastructure_an_ber_2025_31_may_2026_2026_ohchr_attacks_against_ukraine.txt",
+     "bytes": 199060,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2230/attacks_against_ukraine_s_energy_infrastructure_an_ber_2025_31_may_2026_2026_ohchr_attacks_against_ukraine.txt",
+     "where": "repo"
+    },
+    {
+     "name": "attacks_against_ukraine_s_energy_infrastructure_an_ber_2025_31_may_2026_2026_ohchr_attacks_against_ukraine_2.txt",
+     "bytes": 98042,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2230/attacks_against_ukraine_s_energy_infrastructure_an_ber_2025_31_may_2026_2026_ohchr_attacks_against_ukraine_2.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2239,
+   "title": "Human rights situation during the Russian occupation of territory of Ukraine and its aftermath, 24 February 2022 to 31 December 2023",
+   "year": "2023",
+   "author": "Office of the United Nations High Commissioner for Human Rights (HRMMU)",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2239",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2239",
+   "source": "http://ukraine.ohchr.org/sites/default/files/2024-04/2024-03-20%20OHCHR%20Report%20on%20Occupation%20and%20Aftermath_EN.pdf",
+   "files": [
+    {
+     "name": "human_rights_situation_during_the_russian_occupati_to_31_december_2023_2023_ohchr_human_rights_situation_d.pdf",
+     "bytes": 2418446,
+     "sha256": "eeb7d0f33ef08d444ad5897d71f4a08e0eddc163919189c94b96e83f7d28ad8d",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2239/human_rights_situation_during_the_russian_occupati_to_31_december_2023_2023_ohchr_human_rights_situation_d.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "human_rights_situation_during_the_russian_occupati_to_31_december_2023_2023_ohchr_human_rights_situation_d_2.pdf",
+     "bytes": 2596237,
+     "sha256": "7617c9bc2b832ba0ca900743da493ea6c77b7ae71419e77f59b32e7f7555bb76",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2239/human_rights_situation_during_the_russian_occupati_to_31_december_2023_2023_ohchr_human_rights_situation_d_2.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "human_rights_situation_during_the_russian_occupati_to_31_december_2023_2023_ohchr_human_rights_situation_d.txt",
+     "bytes": 221007,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2239/human_rights_situation_during_the_russian_occupati_to_31_december_2023_2023_ohchr_human_rights_situation_d.txt",
+     "where": "repo"
+    },
+    {
+     "name": "human_rights_situation_during_the_russian_occupati_to_31_december_2023_2023_ohchr_human_rights_situation_d_2.txt",
+     "bytes": 409406,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2239/human_rights_situation_during_the_russian_occupati_to_31_december_2023_2023_ohchr_human_rights_situation_d_2.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2243,
+   "title": "Report on the Human Rights Situation in Ukraine, 1 June – 30 November 2025",
+   "year": "2025",
+   "author": "Office of the United Nations High Commissioner for Human Rights (HRMMU)",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2243",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2243",
+   "source": "https://ukraine.ohchr.org/sites/default/files/2025-12/2025-12-09%20OHCHR%2043rd%20periodic%20report%20on%20Ukraine%20ENG.pdf",
+   "files": [
+    {
+     "name": "report_on_the_human_rights_situation_in_ukraine_1_june_30_november_2025_2025_ohchr_periodic_1_june_30_novem.pdf",
+     "bytes": 10040038,
+     "sha256": "e2be6b2df14e347dc68d5690b20d3ae12e7e3d4bfc44181d40595f823b533f83",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2243/report_on_the_human_rights_situation_in_ukraine_1_june_30_november_2025_2025_ohchr_periodic_1_june_30_novem.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "report_on_the_human_rights_situation_in_ukraine_1_june_30_november_2025_2025_ohchr_periodic_1_june_30_novem_2.pdf",
+     "bytes": 5893098,
+     "sha256": "c16c073753aa812618388d4ca25b1406e669c50dd0b56f7bdb701c364291cd5d",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2243/report_on_the_human_rights_situation_in_ukraine_1_june_30_november_2025_2025_ohchr_periodic_1_june_30_novem_2.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "report_on_the_human_rights_situation_in_ukraine_1_june_30_november_2025_2025_ohchr_periodic_1_june_30_novem.txt",
+     "bytes": 119089,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2243/report_on_the_human_rights_situation_in_ukraine_1_june_30_november_2025_2025_ohchr_periodic_1_june_30_novem.txt",
+     "where": "repo"
+    },
+    {
+     "name": "report_on_the_human_rights_situation_in_ukraine_1_june_30_november_2025_2025_ohchr_periodic_1_june_30_novem_2.txt",
+     "bytes": 215062,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2243/report_on_the_human_rights_situation_in_ukraine_1_june_30_november_2025_2025_ohchr_periodic_1_june_30_novem_2.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2281,
+   "title": "Ten Years of Occupation by the Russian Federation: Human Rights in the Autonomous Republic of Crimea and the City of Sevastopol, Ukraine",
+   "year": "2024",
+   "author": "Office of the United Nations High Commissioner for Human Rights (HRMMU)",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2281",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2281",
+   "source": "https://www.ohchr.org/sites/default/files/documents/countries/ukraine/2024-02-28-OHCHR-Ten-Years-Occupation-Crimea.pdf",
+   "files": [
+    {
+     "name": "ten_years_of_occupation_by_the_russian_federation_f_sevastopol_ukraine_2024_ohchr_ten_years_of_occupation.pdf",
+     "bytes": 613725,
+     "sha256": "0b40ccf9228417e590f2b5a1db27e3df1ef3afe8079040e89bea7af1d89d95ac",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2281/ten_years_of_occupation_by_the_russian_federation_f_sevastopol_ukraine_2024_ohchr_ten_years_of_occupation.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "ten_years_of_occupation_by_the_russian_federation_f_sevastopol_ukraine_2024_ohchr_ten_years_of_occupation_2.pdf",
+     "bytes": 587790,
+     "sha256": "4f87bb652618b868fd115f78405696606d19f99710660adb95623973195b001c",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2281/ten_years_of_occupation_by_the_russian_federation_f_sevastopol_ukraine_2024_ohchr_ten_years_of_occupation_2.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "ten_years_of_occupation_by_the_russian_federation_f_sevastopol_ukraine_2024_ohchr_ten_years_of_occupation.txt",
+     "bytes": 102498,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2281/ten_years_of_occupation_by_the_russian_federation_f_sevastopol_ukraine_2024_ohchr_ten_years_of_occupation.txt",
+     "where": "repo"
+    },
+    {
+     "name": "ten_years_of_occupation_by_the_russian_federation_f_sevastopol_ukraine_2024_ohchr_ten_years_of_occupation_2.txt",
+     "bytes": 58209,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2281/ten_years_of_occupation_by_the_russian_federation_f_sevastopol_ukraine_2024_ohchr_ten_years_of_occupation_2.txt",
      "where": "repo"
     }
    ],
@@ -14005,6 +14714,256 @@
    "telegram": {}
   },
   {
+   "id": 2298,
+   "title": "Report on Violations and Abuses of International Humanitarian, Human Rights and Criminal Law related to Militarization and Indoctrination of Ukrainian Children by the Russian Federation (ODIHR.GAL/34/26/Corr.1*, with note verbale 201/2026)",
+   "year": "2026",
+   "author": "OSCE ODIHR, Moscow Mechanism mission of experts",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2298",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2298",
+   "source": "https://odihr.osce.org/odihr/666398",
+   "files": [
+    {
+     "name": "report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization.pdf",
+     "bytes": 2037216,
+     "sha256": "b159481de788e9528311ba26f68e8719ccd4b24431951a2a76dd7c97fa9b7fd3",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2298/report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization_2.pdf",
+     "bytes": 3672023,
+     "sha256": "de24167bb0ff2b2d0b4d16ae293e2a384727a3177d0011d8cf108316e37aac54",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2298/report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization_2.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization.txt",
+     "bytes": 557112,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2298/report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization.txt",
+     "where": "repo"
+    },
+    {
+     "name": "report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization_2.txt",
+     "bytes": 1093307,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2298/report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization_2.txt",
+     "where": "repo"
+    },
+    {
+     "name": "report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization_3.pdf",
+     "bytes": 3442551,
+     "sha256": "6ba465216a34e00b777a3226a34b8f45b85ab0194347fbecc215fdb2f058c472",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2298/report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization_3.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization_3.txt",
+     "bytes": 933838,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2298/report_on_violations_and_abuses_of_international_h_ote_verbale_201_2026_2026_osce_mm_2026_07_militarization_3.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2306,
+   "title": "Eighth Interim Report on reported violations of international humanitarian law and international human rights law in Ukraine (16 December 2025)",
+   "year": "2025",
+   "author": "OSCE Office for Democratic Institutions and Human Rights",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/2306",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2306",
+   "source": "https://www.osce.org/odihr/661354",
+   "files": [
+    {
+     "name": "eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_uk.pdf",
+     "bytes": 935588,
+     "sha256": "ad9351bbb6c447768cf18dd77ca83956bcf29aa7d59cfa149a64fc6a227d47b0",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2306/eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_uk.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_uk.txt",
+     "bytes": 420863,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2306/eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_uk.txt",
+     "where": "repo"
+    },
+    {
+     "name": "eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_ru.pdf",
+     "bytes": 1276431,
+     "sha256": "715b69b2a481780c821fdce5668baf110ca1b3d1c5318ee3d86ba15037227767",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2306/eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_ru.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_en.pdf",
+     "bytes": 1157101,
+     "sha256": "26a712fd43382af8957cb3562e8880c056a0b06c4489d5f441a9fe526f70585b",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2306/eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_en.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_ru.txt",
+     "bytes": 443593,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2306/eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_ru.txt",
+     "where": "repo"
+    },
+    {
+     "name": "eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_en.txt",
+     "bytes": 254606,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2306/eighth_interim_report_on_reported_violations_of_in_ine_16_december_2025_2025_odihr_interim_8_en.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2329,
+   "title": "Case of Ukraine and the Netherlands v. Russia (Applications nos. 8019/16, 43800/14, 28525/20 and 11055/22), Judgment, Grand Chamber",
+   "year": "2025",
+   "author": "European Court of Human Rights",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/2329",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2329",
+   "source": "https://hudoc.echr.coe.int/eng?i=001-244292",
+   "files": [
+    {
+     "name": "case_of_ukraine_and_the_netherlands_v_russia_appli_dgment_grand_chamber_2025_judgment_fr_001_244338.txt",
+     "bytes": 1962348,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2329/case_of_ukraine_and_the_netherlands_v_russia_appli_dgment_grand_chamber_2025_judgment_fr_001_244338.txt",
+     "where": "repo"
+    },
+    {
+     "name": "case_of_ukraine_and_the_netherlands_v_russia_appli_dgment_grand_chamber_2025_judgment_fr_001_244338.pdf",
+     "bytes": 2509465,
+     "sha256": "29aec3d2abf055bd28a4ab4b13e1a1cc271422cf4e26567b48552b04b38f9521",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2329/case_of_ukraine_and_the_netherlands_v_russia_appli_dgment_grand_chamber_2025_judgment_fr_001_244338.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "case_of_ukraine_and_the_netherlands_v_russia_appli_dgment_grand_chamber_2025_judgment_en_001_244292.txt",
+     "bytes": 1627112,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2329/case_of_ukraine_and_the_netherlands_v_russia_appli_dgment_grand_chamber_2025_judgment_en_001_244292.txt",
+     "where": "repo"
+    },
+    {
+     "name": "case_of_ukraine_and_the_netherlands_v_russia_appli_dgment_grand_chamber_2025_judgment_en_001_244292.pdf",
+     "bytes": 2201276,
+     "sha256": "d2c46b522c0ea82b866244592d25b5196f254a2b10d91247b6326d06b247d1a0",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2329/case_of_ukraine_and_the_netherlands_v_russia_appli_dgment_grand_chamber_2025_judgment_en_001_244292.pdf",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2333,
+   "title": "Ukraine and the Netherlands v. Russia (Applications nos. 8019/16, 43800/14 and 28525/20), Decision on admissibility, Grand Chamber, 30 November 2022",
+   "year": "2022",
+   "author": "European Court of Human Rights",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/2333",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2333",
+   "source": "https://hudoc.echr.coe.int/eng?i=001-222889",
+   "files": [
+    {
+     "name": "ukraine_and_the_netherlands_v_russia_applications_ber_30_november_2022_2022.txt",
+     "bytes": 712308,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2333/ukraine_and_the_netherlands_v_russia_applications_ber_30_november_2022_2022.txt",
+     "where": "repo"
+    },
+    {
+     "name": "ukraine_and_the_netherlands_v_russia_applications_ber_30_november_2022_2022.pdf",
+     "bytes": 1090522,
+     "sha256": "d5a24a1131ae629e6a9d15f8f917ce449154d2b75306ee1c97212277aa4c651b",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2333/ukraine_and_the_netherlands_v_russia_applications_ber_30_november_2022_2022.pdf",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2338,
+   "title": "Ukraine v. Russia (re Crimea) (Applications nos. 20958/14 and 38334/18), Decision on admissibility, Grand Chamber, 16 December 2020",
+   "year": "2020",
+   "author": "European Court of Human Rights",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/2338",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2338",
+   "source": "https://hudoc.echr.coe.int/eng?i=001-207622",
+   "files": [
+    {
+     "name": "ukraine_v_russia_re_crimea_applications_nos_20958_ber_16_december_2020_2020.pdf",
+     "bytes": 871168,
+     "sha256": "a8f2d6d8e78140a6745151c808a4ade969985a435531b7f80b8de8e33addc02a",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2338/ukraine_v_russia_re_crimea_applications_nos_20958_ber_16_december_2020_2020.pdf",
+     "where": "repo"
+    },
+    {
+     "name": "ukraine_v_russia_re_crimea_applications_nos_20958_ber_16_december_2020_2020.txt",
+     "bytes": 543964,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2338/ukraine_v_russia_re_crimea_applications_nos_20958_ber_16_december_2020_2020.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2349,
+   "title": "Ukraine: Russian Forces’ Trail of Death in Bucha",
+   "year": "2022",
+   "author": "Human Rights Watch",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "Human Rights Watch: CC BY-NC-ND 3.0, перепубликация без переработки, некоммерчески, со ссылкой",
+   "card": "https://archive.decolonial.ist/2349",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2349",
+   "source": "https://www.hrw.org/news/2022/04/21/ukraine-russian-forces-trail-death-bucha",
+   "files": [
+    {
+     "name": "ukraine_russian_forces_trail_of_death_in_bucha_2022_h_bucha_trail_of_death_2022_en.txt",
+     "bytes": 49816,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2349/ukraine_russian_forces_trail_of_death_in_bucha_2022_h_bucha_trail_of_death_2022_en.txt",
+     "where": "repo"
+    },
+    {
+     "name": "ukraine_russian_forces_trail_of_death_in_bucha_2022_h_bucha_trail_of_death_2022_ru.txt",
+     "bytes": 93182,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2349/ukraine_russian_forces_trail_of_death_in_bucha_2022_h_bucha_trail_of_death_2022_ru.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
    "id": 2375,
    "title": "Daily Report: Central Eurasia (FBIS-SOV-94-197)",
    "year": "1994",
@@ -14016,6 +14975,21 @@
    "why_not": "права: перепубликация (archive.org), издание 1994 года",
    "card": "https://archive.decolonial.ist/2375",
    "source": "https://archive.org/details/micro_IA1176916_0307",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 2378,
+   "title": "Рамзан Кадыров: Сегодня нам необходимо многоженство",
+   "year": "2009",
+   "author": "Свинаренко И.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2009 года под авторским правом",
+   "why_not": "права: современная публикация 2009 года под авторским правом",
+   "card": "https://archive.decolonial.ist/2378",
+   "source": "https://web.archive.org/web/20261008013825/https://rg.ru/2009/04/07/kadirov.html",
    "files": [],
    "telegram": {}
   },
@@ -14061,6 +15035,1410 @@
    "why_not": "права: современная публикация 2014 года под авторским правом",
    "card": "https://archive.decolonial.ist/2382",
    "source": "https://web.archive.org/web/20260713133823/https://ria.ru/20141211/1037221201.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 2416,
+   "title": "Обращение Президента Российской Федерации 24 февраля 2022 года",
+   "year": "2022",
+   "author": "Путин В. В.",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "kremlin.ru: CC BY 4.0",
+   "card": "https://archive.decolonial.ist/2416",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2416",
+   "source": "https://web.archive.org/web/20261014064017/http://kremlin.ru/events/president/news/67843",
+   "files": [
+    {
+     "name": "obraschenie_prezidenta_rossiyskoy_federacii_24_fevralya_2022_goda_2022.txt",
+     "bytes": 43498,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2416/obraschenie_prezidenta_rossiyskoy_federacii_24_fevralya_2022_goda_2022.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2710,
+   "title": "Донбасс – безводный регион. Недостаток воды в оккупации",
+   "year": "2023",
+   "author": "Исак А.",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/2710",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/2710",
+   "source": "https://www.svoboda.org/a/donbass-bezvodnyy-region-nedostatok-vody-v-okkupatsii/32400638.html",
+   "files": [
+    {
+     "name": "donbass_bezvodnyy_region_nedostatok_vody_v_okkupacii_2023.txt",
+     "bytes": 24247,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/2710/donbass_bezvodnyy_region_nedostatok_vody_v_okkupacii_2023.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 2719,
+   "title": "Continued War Against Faith: Religious Genocide in the Occupied Territories of Ukraine, 2022-2025",
+   "year": "2025",
+   "author": "Religious Freedom Initiative",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2025 года под авторским правом",
+   "why_not": "права: современная публикация 2025 года под авторским правом",
+   "card": "https://archive.decolonial.ist/2719",
+   "source": "https://missioneurasia.org/wp-content/uploads/2026/01/Continued-War-Against-Faith_ONLINE.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 2823,
+   "title": "Grozny court recognises the Chechen Republic of Ichkeria as a terrorist organisation",
+   "year": "2026",
+   "author": "Chukharova E.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/2823",
+   "source": "https://oc-media.org/grozny-court-recognises-the-chechen-republic-of-ichkeria-as-a-terrorist-organisation",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 2969,
+   "title": "Бюллетень Правозащитного центра «Мемориал». Ситуация в зоне конфликта на Северном Кавказе: оценка правозащитников. Осень 2017 г.",
+   "year": "2017",
+   "author": "Правозащитный центр «Мемориал»",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (memohrc.org)",
+   "why_not": "права: материал организации или СМИ под авторским правом (memohrc.org)",
+   "card": "https://archive.decolonial.ist/2969",
+   "source": "https://web.archive.org/web/20241203003218/https://memohrc.org/sites/default/files/bulletin_autumn_2017_0_source.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 2978,
+   "title": "В Ростове‑на‑Дону заочно назначили 20 и 19 лет заключения Ахмеду Закаеву и Мураду Юсупову по делу о создании чеченского батальона в Украине",
+   "year": "2025",
+   "author": "Медиазона",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2025 года под авторским правом",
+   "why_not": "права: современная публикация 2025 года под авторским правом",
+   "card": "https://archive.decolonial.ist/2978",
+   "source": "https://zona.media/news/2025/01/14/zakaev_i_yusupov",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3014,
+   "title": "Ибрагим Янгулбаев: В Чечне похитили сыновей и мужей выступавших против мобилизации женщин и силой отправили их на войну",
+   "year": "2022",
+   "author": "The Insider",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2022 года под авторским правом",
+   "why_not": "права: современная публикация 2022 года под авторским правом",
+   "card": "https://archive.decolonial.ist/3014",
+   "source": "https://web.archive.org/web/20260929212642/https://theins.ru/news/255325",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3081,
+   "title": "Рамзан Кадыров пообещал 1 миллион долларов за информацию о местонахождении батальонов Мансура и Дудаева в Украине",
+   "year": "2022",
+   "author": "Новая газета Европа",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2022 года под авторским правом",
+   "why_not": "права: современная публикация 2022 года под авторским правом",
+   "card": "https://archive.decolonial.ist/3081",
+   "source": "https://novayagazeta.eu/articles/2022/04/26/ramzan-kadyrovpoobeshchal-1-million-dollarov-za-informatsiiu-o-mestonakhozhdenii-batalonov-mansura-i-dudaeva-v-ukraine-news",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3112,
+   "title": "Чеченский рекрутинг: подарок падишаха",
+   "year": "2026",
+   "author": "Отдел расследований «Новой газеты Европа»",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/3112",
+   "source": "https://novayagazeta.eu/articles/2026/07/21/chechenskii-rekruting-podarok-padishakha",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3128,
+   "title": "Глава МИД Катара напомнит Путину о \"долгах\" по делу Зелимхана Яндарбиева",
+   "year": "2006",
+   "author": "NEWSru.co.il",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2006 года под авторским правом",
+   "why_not": "права: современная публикация 2006 года под авторским правом",
+   "card": "https://archive.decolonial.ist/3128",
+   "source": "https://www.newsru.co.il/world/17oct2006/yand.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3156,
+   "title": "How Russia’s Invasion Flattened a Ukrainian Border City",
+   "year": "2024",
+   "author": "Bellingcat Investigation Team",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (bellingcat.com)",
+   "why_not": "права: материал организации или СМИ под авторским правом (bellingcat.com)",
+   "card": "https://archive.decolonial.ist/3156",
+   "source": "https://www.bellingcat.com/news/2024/10/28/how-russias-invasion-flattened-a-ukrainian-border-city/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3196,
+   "title": "Новини за 2 квітня 2022",
+   "year": "2022",
+   "author": "Суспільне Новини",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (suspilne.media)",
+   "why_not": "права: материал организации или СМИ под авторским правом (suspilne.media)",
+   "card": "https://archive.decolonial.ist/3196",
+   "source": "https://suspilne.media/archive/2022/4/2/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3273,
+   "title": "Обращение Президента Российской Федерации 18 марта 2014 года",
+   "year": "2014",
+   "author": "Путин В. В.",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "kremlin.ru: CC BY 4.0",
+   "card": "https://archive.decolonial.ist/3273",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/3273",
+   "source": "https://web.archive.org/web/20261011225926/http://kremlin.ru/events/president/news/20603",
+   "files": [
+    {
+     "name": "obraschenie_prezidenta_rossiyskoy_federacii_18_marta_2014_goda_2014.txt",
+     "bytes": 62290,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/3273/obraschenie_prezidenta_rossiyskoy_federacii_18_marta_2014_goda_2014.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 3372,
+   "title": "«Росатом» перетворив окуповану ЗАЕС на катівню, одного співробітника вбили – Truth Hounds",
+   "year": "2023",
+   "author": "Радіо Свобода",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/3372",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/3372",
+   "source": "https://www.radiosvoboda.org/a/news-rosatom-zaes-kativnya-truth-hounds/32599080.html",
+   "files": [
+    {
+     "name": "rosatom_peretvoriv_okupovanu_zaes_na_kativnyu_odno_a_vbili_truth_hounds_2023.txt",
+     "bytes": 6237,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/3372/rosatom_peretvoriv_okupovanu_zaes_na_kativnyu_odno_a_vbili_truth_hounds_2023.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 3723,
+   "title": "Чеченский рекрутинг. Провал операции «Танцы на Крещатике». Как устроена «кадыровская армия», обеспечившая чеченскому главе политическое бессмертие",
+   "year": "2026",
+   "author": "Отдел расследований «Новой газеты Европа»",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/3723",
+   "source": "https://novayagazeta.eu/articles/2026/07/06/chechenskii-rekruting-proval-operatsii-tantsy-na-kreshchatike",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3756,
+   "title": "Год назад в Чечне был убит президент Ичкерии Абдул-Халим Садулаев",
+   "year": "2007",
+   "author": "Абубакаров С.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2007 года под авторским правом",
+   "why_not": "права: современная публикация 2007 года под авторским правом",
+   "card": "https://archive.decolonial.ist/3756",
+   "source": "https://www.kavkaz-uzel.media/articles/116728",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 3825,
+   "title": "«Угрожают матери и сестрам». Как в Чечне «добровольцев» насильно отправляют воевать в Украину",
+   "year": "2022",
+   "author": "The Insider",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2022 года под авторским правом",
+   "why_not": "права: современная публикация 2022 года под авторским правом",
+   "card": "https://archive.decolonial.ist/3825",
+   "source": "https://web.archive.org/web/20261003161402/https://theins.ru/obshestvo/252025",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4046,
+   "title": "Ахмед Закаев в Турине. Правда об агрессии РФ с 1992 года прозвучала в Европе",
+   "year": "2026",
+   "author": "Закаев А.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4046",
+   "source": "https://www.youtube.com/watch?v=q4eHZHemTx8",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4047,
+   "title": "Россия подменяет понятия, чтобы освободить себя от норм и правил войны: интервью с Ахмедом Закаевым",
+   "year": "2023",
+   "author": "Мельник В.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2023 года под авторским правом",
+   "why_not": "права: современная публикация 2023 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4047",
+   "source": "https://vikna.tv/ru/istorii/ahmed-zakaev-rasskazal-o-vojne-v-chechne-i-chem-ona-shozha-s-sovremennoj-vojnoj-v-ukraine/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4048,
+   "title": "Official: Chechen wars killed 300,000",
+   "year": "2005",
+   "author": "Al Jazeera",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2005 года под авторским правом",
+   "why_not": "права: современная публикация 2005 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4048",
+   "source": "https://www.aljazeera.com/news/2005/6/26/official-chechen-wars-killed-300000",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4061,
+   "title": "Енциклопедія історії України: Том «Україна — українці». Кн. 1",
+   "year": "2018",
+   "author": "Інститут історії України НАН України",
+   "people": "Украина",
+   "published": false,
+   "rights": "проверить",
+   "basis": "перепубликация (archive.org), издание 2018 года",
+   "why_not": "права: перепубликация (archive.org), издание 2018 года",
+   "card": "https://archive.decolonial.ist/4061",
+   "source": "https://archive.org/details/e0h0u",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4067,
+   "title": "Енциклопедія історії України: Том «Україна — українці». Кн. 2",
+   "year": "2019",
+   "author": "Інститут історії України НАН України",
+   "people": "Украина",
+   "published": false,
+   "rights": "проверить",
+   "basis": "перепубликация (archive.org), издание 2019 года",
+   "why_not": "права: перепубликация (archive.org), издание 2019 года",
+   "card": "https://archive.decolonial.ist/4067",
+   "source": "https://archive.org/details/e0h0u",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4122,
+   "title": "Літопис УПА. Нова серія. Т. 3: Боротьба проти УПА і націоналістичного підпілля: директивні документи ЦК Компартії України 1943-1959",
+   "year": "2001",
+   "author": "Вовк О.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2001 года под авторским правом",
+   "why_not": "права: современная публикация 2001 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4122",
+   "source": "http://archeos.org.ua/wp-content/uploads/2015/12/Літопис-УПА-03-том.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4123,
+   "title": "Післявоєнна трагедія: голод 1946-1947 рр. в Україні",
+   "year": "2006",
+   "author": "Веселова О. М.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2006 года под авторским правом",
+   "why_not": "права: современная публикация 2006 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4123",
+   "source": "https://nasu-periodicals.org.ua/index.php/uhj/article/view/26470",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4124,
+   "title": "Голодомор 1932-1933 років в Україні: документи і матеріали",
+   "year": "2007",
+   "author": "Пиріг Р. Я.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2007 года под авторским правом",
+   "why_not": "права: современная публикация 2007 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4124",
+   "source": "https://openlibrary.org/books/OL18817941M",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4125,
+   "title": "Ruling in the criminal proceedings over genocide in Ukraine in 1932-1933",
+   "year": "2010",
+   "author": "Апеляційний суд міста Києва",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (khpg.org)",
+   "why_not": "права: материал организации или СМИ под авторским правом (khpg.org)",
+   "card": "https://archive.decolonial.ist/4125",
+   "source": "https://archive.khpg.org/en/1265217823",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4126,
+   "title": "The Trilateral Process: The United States, Ukraine, Russia and Nuclear Weapons",
+   "year": "2011",
+   "author": "Pifer S.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2011 года под авторским правом",
+   "why_not": "права: современная публикация 2011 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4126",
+   "source": "https://www.brookings.edu/wp-content/uploads/2016/06/05_trilateral_process_pifer.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4127,
+   "title": "Українські вчені назвали реальну кількість загиблих під час Голодомору",
+   "year": "2018",
+   "author": "Еспресо",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2018 года под авторским правом",
+   "why_not": "права: современная публикация 2018 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4127",
+   "source": "https://espreso.tv/news/2018/01/09/ukrayinski_vcheni_nazvaly_realnu_kilkist_zagyblykh_pid_chas_golodomoru",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4128,
+   "title": "Інформація про обставини втрати Україною управління над Чорноморським флотом колишнього СРСР, обставини його поділу між Україною та РФ та факти, що свідчать про наявність ознак розкрадання військового майна флоту",
+   "year": "2019",
+   "author": "Тимчасова слідча комісія Верховної Ради України",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2019 года под авторским правом",
+   "why_not": "права: современная публикация 2019 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4128",
+   "source": "https://www.ukrmilitary.com/2019/06/tsk-dodatok1.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4129,
+   "title": "ООН підрахувала кількість жертв бойових дій на Донбасі",
+   "year": "2021",
+   "author": "Радіо Свобода",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/4129",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4129",
+   "source": "https://www.radiosvoboda.org/a/news-oon-kst-gertv-boyovyh-donbas/31110937.html",
+   "files": [
+    {
+     "name": "oon_pidrahuvala_kilkist_zhertv_boyovih_diy_na_donbasi_2021.txt",
+     "bytes": 4907,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4129/oon_pidrahuvala_kilkist_zhertv_boyovih_diy_na_donbasi_2021.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4130,
+   "title": "Ukraine Once Had The World’s Largest Tu-160 Blackjack Bomber Fleet",
+   "year": "2021",
+   "author": "Newdick T.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2021 года под авторским правом",
+   "why_not": "права: современная публикация 2021 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4130",
+   "source": "https://www.twz.com/43560/ukraine-once-had-the-worlds-largest-tu-160-blackjack-bomber-fleet",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4131,
+   "title": "Тепер офіційно: частина ракет Х-55, якими Росія обстрілює Україну, були українськими",
+   "year": "2023",
+   "author": "Данилов О.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2023 года под авторским правом",
+   "why_not": "права: современная публикация 2023 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4131",
+   "source": "https://mezha.ua/2023/08/04/x-55-for-gas/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4133,
+   "title": "«Схемы»: РФ использует стратегические бомбардировщики Ту-160, которые Украина отдала ей 25 лет назад",
+   "year": "2024",
+   "author": "Крым.Реалии",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2024 года под авторским правом",
+   "why_not": "права: современная публикация 2024 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4133",
+   "source": "https://ru.krymr.com/a/news-rf-ispol-zuyet-strategicheskiye-bombardirovshchiki/33216906.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4134,
+   "title": "Сага про українські ракетоносці",
+   "year": "2025",
+   "author": "Ступак І.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (ukrinform.ua)",
+   "why_not": "права: материал организации или СМИ под авторским правом (ukrinform.ua)",
+   "card": "https://archive.decolonial.ist/4134",
+   "source": "https://www.ukrinform.ua/rubric-ato/4035008-saga-pro-ukrainski-raketonosci.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4135,
+   "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts",
+   "year": "2026",
+   "author": "Oliynyk T.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (pravda.com.ua)",
+   "why_not": "права: материал организации или СМИ под авторским правом (pravda.com.ua)",
+   "card": "https://archive.decolonial.ist/4135",
+   "source": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4138,
+   "title": "From the most powerful fleet to “disarmament for gas” - how Ukraine lost its strategic aviation",
+   "year": "2026",
+   "author": "Bashynskyi P.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4138",
+   "source": "https://unn.ua/en/news/from-the-most-powerful-fleet-to-disarmament-for-gas-how-ukraine-lost-its-strategic-aviation",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4139,
+   "title": "Діти війни: зведені дані про дітей, які постраждали внаслідок війни Росії проти України",
+   "year": "2026",
+   "author": "Міністерство з питань реінтеграції тимчасово окупованих територій України",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/4139",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4139",
+   "source": "https://childrenofwar.gov.ua/",
+   "files": [
+    {
+     "name": "diti_viyni_zvedeni_dani_pro_ditey_yaki_postrazhdal_rosii_proti_ukraini_2026.txt",
+     "bytes": 4252,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4139/diti_viyni_zvedeni_dani_pro_ditey_yaki_postrazhdal_rosii_proti_ukraini_2026.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4140,
+   "title": "Russian Blood and Treasure: The Ballooning Costs of Putin’s War",
+   "year": "2026",
+   "author": "Jones S. G., McCabe R.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4140",
+   "source": "https://www.csis.org/analysis/russian-blood-and-treasure-ballooning-costs-putins-war",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4141,
+   "title": "UN: Russia killed at least 372 civilians in Ukraine in October – 95% more than last year",
+   "year": "2026",
+   "author": "Diakonov I.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "материал организации или СМИ под авторским правом (pravda.com.ua)",
+   "why_not": "права: материал организации или СМИ под авторским правом (pravda.com.ua)",
+   "card": "https://archive.decolonial.ist/4141",
+   "source": "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4142,
+   "title": "Ukraine's losses in the war",
+   "year": "2026",
+   "author": "UALosses",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4142",
+   "source": "https://ualosses.org/en/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4143,
+   "title": "European Parliament resolution of 15 December 2022 on 90 years after the Holodomor: recognising the mass killing through starvation as genocide",
+   "year": "2022",
+   "author": "Европейский парламент",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/4143",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4143",
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022IP0449",
+   "files": [
+    {
+     "name": "european_parliament_resolution_of_15_december_2022_arvation_as_genocide_2022.txt",
+     "bytes": 9646,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4143/european_parliament_resolution_of_15_december_2022_arvation_as_genocide_2022.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4144,
+   "title": "Investigation: The hidden journey of Ukrainian coal stolen by Russia — and who profits from it",
+   "year": "2025",
+   "author": "Yurchenko A.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2025 года под авторским правом",
+   "why_not": "права: современная публикация 2025 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4144",
+   "source": "https://kyivindependent.com/investigation-who-profits-from-ukraines-stolen-coal-on-the-global-market/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4145,
+   "title": "Russia exported $400M worth of grain from occupied territories in 2025 – intelligence",
+   "year": "2026",
+   "author": "Укрінформ",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4145",
+   "source": "https://www.ukrinform.net/rubric-economy/4083908-russia-exported-400m-worth-of-grain-from-occupied-territories-in-2025-intelligence.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4146,
+   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+   "year": "2026",
+   "author": "UN News",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/4146",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4146",
+   "source": "https://news.un.org/en/story/2026/12/1169007",
+   "files": [
+    {
+     "name": "occupied_ukraine_russia_used_schools_to_erode_chil_ity_un_inquiry_finds_2026.txt",
+     "bytes": 4359,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4146/occupied_ukraine_russia_used_schools_to_erode_chil_ity_un_inquiry_finds_2026.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4147,
+   "title": "The rise and transformation of Bronze Age pastoralists in the Caucasus",
+   "year": "2024",
+   "author": "Ghalichi A. и др.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2024 года под авторским правом",
+   "why_not": "права: современная публикация 2024 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4147",
+   "source": "https://doi.org/10.1038/s41586-024-08113-5",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4148,
+   "title": "Разговор с Карпенко. Ахмед Закаев указал на ошибки",
+   "year": "2025",
+   "author": "Закаев А.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2025 года под авторским правом",
+   "why_not": "права: современная публикация 2025 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4148",
+   "source": "https://www.youtube.com/watch?v=FJsNGYPOcJQ",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4149,
+   "title": "Ахмед Закаев о главном на украинском канале",
+   "year": "2025",
+   "author": "Закаев А.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2025 года под авторским правом",
+   "why_not": "права: современная публикация 2025 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4149",
+   "source": "https://www.youtube.com/watch?v=IxtxeXxdehs",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4150,
+   "title": "Chechnya sees potential for 'nontraditional' deposits",
+   "year": "2004",
+   "author": "Istratov I. V.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2004 года под авторским правом",
+   "why_not": "права: современная публикация 2004 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4150",
+   "source": "https://www.ogj.com/drilling-production/production-operations/article/17231543/chechnya-sees-potential-for-nontraditional-deposits",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4151,
+   "title": "Становление и развитие нефтяной промышленности Чечни (ХIХ-ХХ вв.): монография",
+   "year": "2021",
+   "author": "Сулумов З. Х.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2021 года под авторским правом",
+   "why_not": "права: современная публикация 2021 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4151",
+   "source": "https://web.archive.org/web/20251130155921/https://chspu.ru/wp-content/uploads/2022/03/%D0%9C%D0%9E%D0%9D%D0%9E%D0%93%D0%A0%D0%90%D0%A4%D0%98%D0%AF-%D0%A1%D0%A2%D0%90%D0%9D%D0%9E%D0%92%D0%9B%D0%95%D0%9D%D0%98%D0%95-%D0%98-%D0%A0%D0%90%D0%97%D0%92%D0%98%D0%A2%D0%98%D0%95-%D0%9D%D0%95%D0%A4%D0%A2%D0%AF%D0%9D%D0%9E%D0%99-%D0%9F%D0%A0%D0%9E%D0%9C%D0%AB%D0%A8%D0%9B%D0%95%D0%9D%D0%9D%D0%9E%D0%A1%D0%A2%D0%98-%D0%A7%D0%95%D0%A7%D0%9D%D0%98-19-20-%D0%B2%D0%B2..pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4152,
+   "title": "Куда уходит чеченская нефть?",
+   "year": "2019",
+   "author": "Билалов М.",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/4152",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4152",
+   "source": "https://www.svoboda.org/a/30330155.html",
+   "files": [
+    {
+     "name": "kuda_uhodit_chechenskaya_neft_2019.txt",
+     "bytes": 7515,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4152/kuda_uhodit_chechenskaya_neft_2019.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4153,
+   "title": "Population Transfer: Negotiating the Resettlement of Chechen Refugees in the Ottoman Empire (1865, 1870)",
+   "year": "2023",
+   "author": "Hamed-Troyansky V.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2023 года под авторским правом",
+   "why_not": "права: современная публикация 2023 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4153",
+   "source": "https://www.global.ucsb.edu/sites/default/files/sitefiles/people/Hamed-Troyansky%202023c.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4154,
+   "title": "Северокавказцы в Турции – кто они и чем живут",
+   "year": "2021",
+   "author": "Вачагаев М. М.",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/4154",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4154",
+   "source": "https://www.svoboda.org/a/severokavkaztsy-v-turtsii-kto-oni-i-chem-zhivut/31412865.html",
+   "files": [
+    {
+     "name": "severokavkazcy_v_turcii_kto_oni_i_chem_zhivut_2021.txt",
+     "bytes": 1037,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4154/severokavkazcy_v_turcii_kto_oni_i_chem_zhivut_2021.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4155,
+   "title": "Демографические потери депортированных народов СССР",
+   "year": "2004",
+   "author": "Эдиев Д.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2004 года под авторским правом",
+   "why_not": "права: современная публикация 2004 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4155",
+   "source": "https://web.archive.org/web/20220119191155/http://www.demoscope.ru/acrobat/ps79.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4156,
+   "title": "Численность населения Республики Казахстан по этносам, населенным пунктам и возрасту. Итоги Национальной переписи населения 2021 года в Республике Казахстан",
+   "year": "2025",
+   "author": "Бюро национальной статистики Агентства по стратегическому планированию и реформам Республики Казахстан",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2025 года под авторским правом",
+   "why_not": "права: современная публикация 2025 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4156",
+   "source": "https://web.archive.org/web/20251205203024/https://stat.gov.kz/upload/medialibrary/93d/msehzbw870uc729ejpv5eynfszawxgep/%D0%A7%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%20%D0%BF%D0%BE%20%D1%8D%D1%82%D0%BD%D0%BE%D1%81%D0%B0%D0%BC,%20%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC%20%D0%BF%D1%83%D0%BD%D0%BA%D1%82%D0%B0%D0%BC%20%D0%B8%20%D0%BF%D0%BE%20%D0%B2%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%D0%B0%D0%BC%20(1).xlsx",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4157,
+   "title": "Перепись населения и жилищного фонда Кыргызской Республики 2022 года. Книга II (часть первая) в таблицах: Население Кыргызстана",
+   "year": "2023",
+   "author": "Национальный статистический комитет Кыргызской Республики",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2023 года под авторским правом",
+   "why_not": "права: современная публикация 2023 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4157",
+   "source": "https://web.archive.org/web/20261208164559/https://www.stat.gov.kg/media/publicationarchive/0f717d2d-5078-4e18-8b56-fb2a530462a2.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4158,
+   "title": "Тектонический сдвиг! Ахмед Закаев в Киеве",
+   "year": "2024",
+   "author": "I NEWS",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2024 года под авторским правом",
+   "why_not": "права: современная публикация 2024 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4158",
+   "source": "https://www.youtube.com/watch?v=FzqsCN-Atow",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4159,
+   "title": "Спустились с гор за солью",
+   "year": "2007",
+   "author": "Мокиенко В. М., Никитина Т. Г.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2007 года под авторским правом",
+   "why_not": "права: современная публикация 2007 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4159",
+   "source": "https://web.archive.org/web/20261217152906/https://dic.academic.ru/dic.nsf/proverbs/18036/%D0%A1%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BB%D0%B8%D1%81%D1%8C",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4160,
+   "title": "25 лет. Чеченская война глазами журналистов — с Павлом Лобковым и Вячеславом Измайловым",
+   "year": "2019",
+   "author": "Телеканал Дождь",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2019 года под авторским правом",
+   "why_not": "права: современная публикация 2019 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4160",
+   "source": "https://tvrain.tv/teleshow/dialogi/dialogi-498930/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4161,
+   "title": "II Международная биеннале современного искусства Кавказа открылась в Москве",
+   "year": "2022",
+   "author": "Марков А.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2022 года под авторским правом",
+   "why_not": "права: современная публикация 2022 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4161",
+   "source": "https://teleprogramma.org/afisha/air/nid4349841_au73735auauau_cr73735crcrcr_ii-mezhdunarodnaya-biennale-sovremennogo-iskusstva-kavkaza-otkrylas-v-moskve",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4162,
+   "title": "Этнофолизмы в контексте ассоциативного эксперимента (представления студенческой молодежи)",
+   "year": "2023",
+   "author": "Захарченко С. С.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "проверить",
+   "basis": "издание 2023 года (cyberleninka.ru): статус прав не установлен",
+   "why_not": "права: издание 2023 года (cyberleninka.ru): статус прав не установлен",
+   "card": "https://archive.decolonial.ist/4162",
+   "source": "https://cyberleninka.ru/article/n/etnofolizmy-v-kontekste-assotsiativnogo-eksperimenta-predstavleniya-studencheskoy-molodezhi",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4163,
+   "title": "О сынах народа на примере одной сельской улицы («Вести республики»)",
+   "year": "2012",
+   "author": "Ицлаев А.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2012 года под авторским правом",
+   "why_not": "права: современная публикация 2012 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4163",
+   "source": "https://www.grozny-inform.ru/news/review/36836/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4164,
+   "title": "Конституция Российской Федерации. Глава 1. Основы конституционного строя",
+   "year": "1993",
+   "author": "Российская Федерация",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/4164",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4164",
+   "source": "https://web.archive.org/web/20261216180618/http://www.constitution.ru/10003000/10003000-3.htm",
+   "files": [
+    {
+     "name": "konstituciya_rossiyskoy_federacii_glava_1_osnovy_konstitucionnogo_stroya_1993.txt",
+     "bytes": 13122,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4164/konstituciya_rossiyskoy_federacii_glava_1_osnovy_konstitucionnogo_stroya_1993.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4165,
+   "title": "Opinion No. 193 (1996) on Russia's request for membership of the Council of Europe",
+   "year": "1996",
+   "author": "Parliamentary Assembly of the Council of Europe",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "документ межгосударственного органа: свободное воспроизведение с указанием источника",
+   "card": "https://archive.decolonial.ist/4165",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4165",
+   "source": "https://web.archive.org/web/20110101104532/http://assembly.coe.int/documents/AdoptedText/TA96/Eopi193.htm",
+   "files": [
+    {
+     "name": "opinion_no_193_1996_on_russia_s_request_for_member_he_council_of_europe_1996.txt",
+     "bytes": 12979,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4165/opinion_no_193_1996_on_russia_s_request_for_member_he_council_of_europe_1996.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4166,
+   "title": "Временное соглашение о торговле и связанных с торговлей вопросах между Европейским сообществом, Европейским объединением угля и стали и Европейским сообществом по атомной энергии, с одной стороны, и Правительством Российской Федерации, с другой стороны",
+   "year": "1995",
+   "author": "Европейское сообщество; Российская Федерация",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно: документ",
+   "basis": "официальный документ: тексты актов авторским правом не охраняются (текст с base.garant.ru)",
+   "card": "https://archive.decolonial.ist/4166",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4166",
+   "source": "https://web.archive.org/web/20261217152817/https://base.garant.ru/2560531/",
+   "files": [
+    {
+     "name": "vremennoe_soglashenie_o_torgovle_i_svyazannyh_s_to_cii_s_drugoy_storony_1995.txt",
+     "bytes": 43612,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4166/vremennoe_soglashenie_o_torgovle_i_svyazannyh_s_to_cii_s_drugoy_storony_1995.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4167,
+   "title": "Wojny czeczeńskie – „błąd”, „hańba” czy „narodowa tragedia” Rosji? Obraz konfliktów rosyjsko-czeczeńskich w rosyjskich podręcznikach do historii",
+   "year": "2017",
+   "author": "Kadykało A.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2017 года под авторским правом",
+   "why_not": "права: современная публикация 2017 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4167",
+   "source": "https://bibliotekanauki.pl/articles/1807257.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4168,
+   "title": "История России. 1945 год - начало XXI века. 11 класс. Базовый уровень: учебник",
+   "year": "2023",
+   "author": "Мединский В. Р., Торкунов А. В.",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2023 года под авторским правом",
+   "why_not": "права: современная публикация 2023 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4168",
+   "source": "https://books.google.com/books?id=q1hM0AEACAAJ",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4169,
+   "title": "Каждая восьмая смерть в ЕАО и каждая девятая на Чукотке оказались связаны с войной. В Москве — лишь каждая 85-я, в Чечне — каждая 21-я",
+   "year": "2026",
+   "author": "Агентство",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4169",
+   "source": "https://www.agents.media/kazhdaya-vosmaya-smert-v-eao-i-kazhdaya-devyataya-na-chukotke-okazalis-svyazany-s-vojnoj-v-moskve-lish-kazhdaya-85-ya-v-chechne-kazhdaya-21-ya/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4170,
+   "title": "Каждая 21 смерть в Чечне связана с войной. Больше всего погибших – на Кубани",
+   "year": "2026",
+   "author": "Радио Свобода",
+   "people": "Чечня",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/4170",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4170",
+   "source": "https://www.svoboda.org/a/kazhdaya-21-smertj-v-chechne-svyazana-s-voynoy-boljshe-vsego-pogibshih-na-kubani/33902622.html",
+   "files": [
+    {
+     "name": "kazhdaya_21_smert_v_chechne_svyazana_s_voynoy_bols_pogibshih_na_kubani_2026.txt",
+     "bytes": 3571,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4170/kazhdaya_21_smert_v_chechne_svyazana_s_voynoy_bols_pogibshih_na_kubani_2026.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4171,
+   "title": "Утечка Росстата",
+   "year": "2026",
+   "author": "Центр «Досье»",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4171",
+   "source": "https://dossier.center/rosstat/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4172,
+   "title": "Чеченская Республика — список погибших в СВО",
+   "year": "2026",
+   "author": "Медиазона",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4172",
+   "source": "https://200.zona.media/Чеченская_Республика.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4173,
+   "title": "География войны. Узнайте, кто погиб в вашем родном городе или селе: «Медиазона» публикует карту потерь",
+   "year": "2026",
+   "author": "Медиазона",
+   "people": "Чечня",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4173",
+   "source": "https://zona.media/article/2026/02/24/warmap",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4174,
+   "title": "Harvard prof. Serhii Plokhii traces historical path to Ukraine War",
+   "year": "2023",
+   "author": "Pillai A.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2023 года под авторским правом",
+   "why_not": "права: современная публикация 2023 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4174",
+   "source": "https://sites.tufts.edu/fletcherrussia/?p=14167",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4175,
+   "title": "Міста, яких більше немає",
+   "year": "2026",
+   "author": "Главред",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4175",
+   "source": "https://glavred.net/longrid/14-mista-yakih-bilshe-nemaye.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4176,
+   "title": "The Ukrainian Cities Obliterated In Russia's Self-Proclaimed 'Liberation'",
+   "year": "2023",
+   "author": "Kuzmenko S., Schreck C.",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/4176",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4176",
+   "source": "https://www.rferl.org/a/32454453.html",
+   "files": [
+    {
+     "name": "the_ukrainian_cities_obliterated_in_russia_s_self_proclaimed_liberation_2023.txt",
+     "bytes": 14160,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4176/the_ukrainian_cities_obliterated_in_russia_s_self_proclaimed_liberation_2023.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4177,
+   "title": "Залишилася лише точка на карті: як виглядають знищені Росією міста України",
+   "year": "2025",
+   "author": "Іщенко М.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2025 года под авторским правом",
+   "why_not": "права: современная публикация 2025 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4177",
+   "source": "https://news.telegraf.com.ua/ukr/ukraina/2025-02-23/5899278-zalishilasya-lishe-tochka-na-karti-yak-viglyadayut-znishcheni-rosieyu-mista-ukraini",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4178,
+   "title": "Сирський: зараз лінія фронту становить 1218 кілометрів, за останній місяць вона зменшилася",
+   "year": "2025",
+   "author": "Радіо Свобода",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/4178",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4178",
+   "source": "https://www.radiosvoboda.org/a/news-syrskyy-front-sytuatsiya/33618542.html",
+   "files": [
+    {
+     "name": "sirskiy_zaraz_liniya_frontu_stanovit_1218_kilometr_ac_vona_zmenshilasya_2025.txt",
+     "bytes": 3126,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4178/sirskiy_zaraz_liniya_frontu_stanovit_1218_kilometr_ac_vona_zmenshilasya_2025.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4179,
+   "title": "Russia plans to increase the length of the front - Syrskyi",
+   "year": "2026",
+   "author": "Rozgon O.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4179",
+   "source": "https://unn.ua/en/news/russia-plans-to-increase-the-length-of-the-front-syrskyi",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4180,
+   "title": "Чисельність наявного населення України на 1 січня 2022 року",
+   "year": "2022",
+   "author": "Державна служба статистики України",
+   "people": "Украина",
+   "published": false,
+   "rights": "проверить",
+   "basis": "официальный сайт (ukrstat.gov.ua), но это не акт",
+   "why_not": "права: официальный сайт (ukrstat.gov.ua), но это не акт",
+   "card": "https://archive.decolonial.ist/4180",
+   "source": "https://ukrstat.gov.ua/druk/publicat/kat_u/2022/zb/05/zb_%D0%A1huselnist.pdf",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4181,
+   "title": "Россия признала \"непригодными\" для жизни 25 городов и поселков Донбасса. Что это значит для экономики и остающихся там людей?",
+   "year": "2026",
+   "author": "Александров А.",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "RFE/RL: перепубликация текста разрешена со ссылкой на оригинал и копирайтом RFE/RL",
+   "card": "https://archive.decolonial.ist/4181",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4181",
+   "source": "https://www.currenttime.tv/a/33908351.html",
+   "files": [
+    {
+     "name": "rossiya_priznala_neprigodnymi_dlya_zhizni_25_gorod_uschihsya_tam_lyudey_2026.txt",
+     "bytes": 14680,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4181/rossiya_priznala_neprigodnymi_dlya_zhizni_25_gorod_uschihsya_tam_lyudey_2026.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4182,
+   "title": "Перечень населенных пунктов прифронтовых муниципальных образований ЛНР, относящихся (из-за боевых действий) к категориям: «непригодные для проживания» и «недоступные для посещения»",
+   "year": "2026",
+   "author": "Луганский информационный центр",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4182",
+   "source": "https://web.archive.org/web/20261204091752/https://lug-info.ru/statements/perechen-naselennyh-punktov-prifrontovyh-municipalnyh-obrazovanij-lnr/",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4183,
+   "title": "Зеленський назвав кількість дронів та ракет, якими рф атакувала Україну за тиждень",
+   "year": "2026",
+   "author": "Слово і Діло",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4183",
+   "source": "https://www.slovoidilo.ua/2026/12/06/novyna/bezpeka/zelenskyj-nazvav-kilkist-droniv-ta-raket-yakymy-rf-atakuvala-ukrayinu-tyzhden",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4184,
+   "title": "Зеленський: за тиждень Росія випустила по Україні майже 1500 авіабомб і понад 80 ракет",
+   "year": "2026",
+   "author": "Капустянська І.",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2026 года под авторским правом",
+   "why_not": "права: современная публикация 2026 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4184",
+   "source": "https://lb.ua/society/2026/12/13/788079_zelenskiy_tizhden_rosiya.html",
+   "files": [],
+   "telegram": {}
+  },
+  {
+   "id": 4185,
+   "title": "Draft Resolution “On the Statement of the Verkhovna Rada of Ukraine on Energy Terrorism of the russian federation” (Reg. No. 8230) was registered in the Parliament",
+   "year": "2022",
+   "author": "Верховна Рада України",
+   "people": "Украина",
+   "published": true,
+   "rights": "свободно",
+   "basis": "официальный документ: законы, указы, постановления и решения судов авторским правом не охраняются",
+   "card": "https://archive.decolonial.ist/4185",
+   "github": "https://github.com/decolonial-ist/archive/tree/main/4185",
+   "source": "https://www.rada.gov.ua/en/news/News/top_news/230738.html",
+   "files": [
+    {
+     "name": "draft_resolution_on_the_statement_of_the_verkhovna_ed_in_the_parliament_2022.txt",
+     "bytes": 1856,
+     "sha256": "",
+     "url": "https://github.com/decolonial-ist/archive/blob/main/4185/draft_resolution_on_the_statement_of_the_verkhovna_ed_in_the_parliament_2022.txt",
+     "where": "repo"
+    }
+   ],
+   "telegram": {}
+  },
+  {
+   "id": 4186,
+   "title": "Rada calls on international community to condemn Russia's energy terrorism",
+   "year": "2022",
+   "author": "Interfax-Ukraine",
+   "people": "Украина",
+   "published": false,
+   "rights": "нельзя",
+   "basis": "современная публикация 2022 года под авторским правом",
+   "why_not": "права: современная публикация 2022 года под авторским правом",
+   "card": "https://archive.decolonial.ist/4186",
+   "source": "https://interfax.com.ua/news/general/875809.html",
    "files": [],
    "telegram": {}
   }
